@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="P P Savani University Campus Bus Placeholder">
+  <rect width="800" height="600" fill="#172554" />
+  <rect x="60" y="60" width="680" height="480" rx="12" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 6" />
+  <!-- Simple bus icon -->
+  <rect x="250" y="190" width="300" height="140" rx="16" fill="#ffffff" />
+  <rect x="270" y="210" width="110" height="60" rx="6" fill="#cbd5e1" />
+  <rect x="395" y="210" width="135" height="60" rx="6" fill="#cbd5e1" />
+  <circle cx="310" cy="340" r="24" fill="#0f172a" />
+  <circle cx="310" cy="340" r="10" fill="#94a3b8" />
+  <circle cx="490" cy="340" r="24" fill="#0f172a" />
+  <circle cx="490" cy="340" r="10" fill="#94a3b8" />
+  <!-- Placeholder text -->
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#ffffff">
+    Campus / Bus Photograph Placeholder
+  </text>
+  <text x="400" y="455" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#cbd5e1">
+    Replace with P P Savani University bus photo
+  </text>
+</svg>
+
