@@ -6,7 +6,8 @@ This document helps team members, reviewers, or future developers understand the
 
 - **Stage:** Frontend Login Page Prototype Complete
 - **Application Code:** College-style `LoginPage` (`src/pages/LoginPage.jsx`) and temporary Gujarati voice typing feasibility test page at `/voice-test` (`src/pages/VoiceTestPage.jsx`).
-- **Git:** Initialized in `College-Transport/`.
+- **Git & GitHub:** Initialized in `College-Transport/` and pushed to `https://github.com/TilakR05/CampusTransit.git` (`main`). `.env` is verified ignored by Git.
+- **Feasibility Scripts:** `scripts/test-gemini.mjs` verified `gemini-3.5-flash-lite` (free tier) for Gujarati spelling/grammar correction and EN/HI translation. Run with `node --env-file=.env scripts/test-gemini.mjs`.
 - **Not Yet Implemented:** Actual authentication, Supabase integration, dashboards, transport CRUD, trip status, complaints, multilingual announcements, GPS/maps, and PWA.
 
 ## Installed Dependencies

@@ -23,6 +23,10 @@ This file tracks **weekly progress for university reporting**.
   - Refined mobile layout in `src/pages/LoginPage.jsx` by hiding the bus photograph placeholder on mobile (`hidden md:block`) and reducing vertical padding/spacing while keeping the desktop layout unchanged.
   - Created temporary Gujarati voice typing feasibility test page at `/voice-test` (`src/pages/VoiceTestPage.jsx`) using the browser Web Speech API (`gu-IN`), with start/stop microphone buttons, editable text area, error/listening states, and external speech service notice.
   - Verified production build (`npm run build`: 26 modules transformed, 0 errors).
+  - Connected local Git repository to GitHub (`https://github.com/TilakR05/CampusTransit.git`) and pushed `main` branch (`5ac090c`).
+  - Verified `.env` is ignored by Git (`.gitignore:27:.env`).
+  - Created and ran `scripts/test-gemini.mjs` using `gemini-3.5-flash-lite` (free tier) and Node.js native `fetch` with `--env-file=.env`.
+  - **Actual Gemini API Test Results (5 Cases):** Improved `scripts/test-gemini.mjs` to convert mixed Gujarati-English into clear Gujarati while preserving bus numbers, dates, timings, and proper/location names (`Kamrej` → `કામરેજ`/`कामरेज`). All 5 fictional transport announcements passed with accurate Gujarati, English, and Hindi outputs and no invented details (minor note: loanwords like `technical issue` may be transliterated as `ટેક્નિકલ ઇશ્યુ`).
 - **Pending Manual Tests:**
   - Manual testing of `/voice-test` on desktop browser (`http://localhost:5173/voice-test`).
   - Manual testing of `/voice-test` on mobile browser (requires HTTPS for microphone access).

@@ -14,4 +14,4 @@ This file records key technical and design decisions. Previous decision history 
 | **DEC-06** | 2026-12-27 | Phase 2 Maps & GPS: Leaflet.js + OpenStreetMap + Browser Geolocation API | **Approved** | Free, open-source, Phase 2 |
 | **DEC-07** | 2026-12-27 | Mobile PWA support deferred until core responsive web app is functional | **Approved** | Keeps Phase 1 focused |
 | **DEC-08** | 2026-12-27 | Hosting: Vercel | **Proposed** | Free-tier frontend hosting |
-| **DEC-09** | 2026-12-27 | Gujarati voice typing, spelling/grammar correction & EN/HI translation approach | **Pending** | Must pass feasibility test before committing |
+| **DEC-09** | 2026-12-27 | Gujarati voice typing, spelling/grammar correction & EN/HI translation approach | **Tested (Feasible)** | Web Speech API (`gu-IN`) prototype created at `/voice-test`; Gemini API (`gemini-3.5-flash-lite` free tier) passed spelling/grammar correction and EN/HI translation feasibility test via `scripts/test-gemini.mjs`. Must run server-side/Edge Function so `GEMINI_API_KEY` is never exposed to the React frontend. |
